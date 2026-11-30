@@ -1,0 +1,41 @@
+# runtime state — written by the shell, personal to each install
+verobar/blur.json
+verobar/clock_reminders.json
+verobar/chrono.json
+verobar/mpris_shazam.json
+verodocks/pinned.json
+verodocks/usage.json
+verodocks/wallpaper.json
+veromoji/config.json
+veromoji/state.json
+verokeys/state.json
+veroprefs/prefs.json
+verowidgets/widgets.json
+verodesktop/icons.json
+
+# editor / tooling
+.claude/
+*.qmlc
+*.jsc
+# a merge's leftovers
+*.orig
+*.rej
+
+# screenshot originals — the committed .webp versions are what the README uses
+assets/*.png
+
+# python bytecode from the emoji reader
+__pycache__/
+
+# generated on demand from each theme's own dark palette
+support/vero/themes/*/quickshell-light.json
+
+# the login screen's wallpaper, blurred from whatever the desktop is using
+support/sddm/vero/background.jpg
+
+# alarms set in Clock, personal like the rest
+verobar/alarms.json
+
+# large third-party wallpaper sets stay local; the small theme packs ship
+wallpapers/matugen/
+wallpapers/pywal/
