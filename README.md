@@ -2,31 +2,28 @@
 
 <img src="assets/logo.svg" width="96" alt="Vero">
 
-# Vero
+# 🖥️ Vero
+### A Material 3 Expressive desktop for Hyprland, built on Quickshell
 
-### Vero is an ecosystem.
+[![Version](https://img.shields.io/badge/Version-v0.1-00F0FF?style=flat)](https://github.com/5aranx/vero/releases)
+[![Quickshell](https://img.shields.io/badge/Quickshell-QML-41CD52?style=flat&logo=qt&logoColor=white)](https://quickshell.org)
+[![Hyprland 0.55+](https://img.shields.io/badge/Hyprland-0.55%2B-58E1FF?style=flat&logo=hyprland&logoColor=white)](https://hypr.land)
+[![Arch Linux](https://img.shields.io/badge/Platform-Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)](https://archlinux.org)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A Material 3 Expressive desktop for Hyprland, built on [Quickshell](https://quickshell.org).<br>
-The shell, its own apps, its own icons, pointer and login screen, all coloured by your wallpaper.
+<br/>
 
-**[Install](#install)** &nbsp;·&nbsp;
-**[Tour](#a-tour)** &nbsp;·&nbsp;
-**[What's in it](#whats-in-it)** &nbsp;·&nbsp;
-**[Keybinds](#keybinds)** &nbsp;·&nbsp;
-**[IPC](#ipc-reference)** &nbsp;·&nbsp;
+<p align="center">
+  <b>Vero is an ecosystem: the shell, its own apps, its own icons, pointer and login screen, all coloured by your wallpaper.</b><br/>
+  A bar, a dock that grows into the launcher, a control centre you lay out yourself and desktop widgets, alongside Lumen for files, Lens for pictures and videos, and VeroShot for screenshots and recording.
+</p>
+
+**[Install](#-install)** &nbsp;·&nbsp;
+**[Tour](#-a-tour)** &nbsp;·&nbsp;
+**[What's in it](#-whats-in-it)** &nbsp;·&nbsp;
+**[Keybinds](#-keybinds)** &nbsp;·&nbsp;
+**[IPC](#-ipc-reference)** &nbsp;·&nbsp;
 **[Changelog](CHANGELOG.md)**
-
-<p>
-  <a href="https://github.com/5aranx/vero/releases"><img alt="Version" src="https://img.shields.io/badge/VERSION-v0.1-00F0FF?style=for-the-badge&labelColor=00363A"></a>
-  <a href="https://github.com/5aranx/vero/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/5aranx/vero?style=for-the-badge&label=STARS&labelColor=00363A&color=B7C7EA"></a>
-  <a href="https://github.com/5aranx/vero/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/5aranx/vero?style=for-the-badge&label=LAST%20COMMIT&labelColor=00363A&color=80D4DC"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/LICENSE-MIT-80CBC4?style=for-the-badge&labelColor=00363A"></a>
-</p>
-<p>
-  <img alt="Arch Linux" src="https://img.shields.io/badge/ARCH%20LINUX-80D4DC?style=for-the-badge&logo=archlinux&logoColor=00363A">
-  <img alt="Hyprland" src="https://img.shields.io/badge/HYPRLAND%200.55%2B-80CBC4?style=for-the-badge&labelColor=00363A">
-  <a href="https://quickshell.org"><img alt="Built on Quickshell" src="https://img.shields.io/badge/BUILT%20ON-QUICKSHELL-B7C7EA?style=for-the-badge&labelColor=00363A"></a>
-</p>
 
 <img src="assets/desktop.webp" alt="The Vero desktop in blue: a clock, a calendar, the song playing and the weather on the left, battery, system and to-do widgets on the right, and the visualiser along the bottom">
 
@@ -39,7 +36,9 @@ The shell, its own apps, its own icons, pointer and login screen, all coloured b
 > **Hear about new versions** with **Watch → Custom → Releases** at the top of
 > the [repository](https://github.com/5aranx/vero). See [Updating](#updating).
 
-## The ecosystem
+---
+
+## 🧩 The ecosystem
 
 <table>
 <tr>
@@ -72,7 +71,7 @@ The shell, its own apps, its own icons, pointer and login screen, all coloured b
 </td>
 <td>
 
-[One palette from your wallpaper](#theming), light or dark<br>
+[One palette from your wallpaper](#-theming), light or dark<br>
 Every app themed along: GTK, Qt, KDE, kitty, Zen, VSCodium<br>
 [Icons of Vero's own](#look-and-motion)<br>
 [A pointer of Vero's own](#look-and-motion)<br>
@@ -84,7 +83,9 @@ Google Sans Flex, built in
 </tr>
 </table>
 
-## A tour
+---
+
+## 📸 A tour
 
 <table>
 <tr>
@@ -115,17 +116,21 @@ Google Sans Flex, built in
 </tr>
 </table>
 
-## Install
+---
+
+## 🚀 Install
 
 Vero needs **Arch Linux** and **Hyprland 0.55 or newer** (the installer brings
-Hyprland if it is missing), and installs to `~/.config/quickshell`. Run this from the Vero source directory:
+Hyprland if it is missing), and installs to `~/.config/quickshell`. Clone the repository and run the installer from it:
 
 ```sh
+git clone https://github.com/5aranx/vero.git
+cd vero
 ./install.sh
 ```
 
-In a Wayland session that opens the installer in a window, with a tour of Vero
-playing while it works: pick what comes with it with switches, enter your
+In a Wayland session the installer opens in a window, with a tour of Vero
+playing while it works: use switches to pick what comes with it, enter your
 password once, and answer anything it asks with buttons. **Start Vero** at the
 end puts the new binds live and starts the shell. Without a Wayland session,
 with any option on the command line, or with `--terminal`, it runs in the
@@ -210,7 +215,9 @@ lists what else it left in place, each with a timestamped backup beside it.
 
 </details>
 
-## What's in it
+---
+
+## ✨ What's in it
 
 Every surface is themed from the same palette and moves the same way. Click a
 part to open it.
@@ -481,7 +488,7 @@ Notifications are grouped by app with inline reply and progress bars, the
 newest growing out of the bell; do-not-disturb has quiet hours and a rule for
 fullscreen windows. The **OSD** shows volume, brightness, the microphone, Caps
 Lock and Num Lock as a card or as a notch rising out of the bottom edge, and
-with the dock a notch too, the dock itself turns into it. **Toasts** say small
+when the dock is a notch too, the dock itself turns into it. **Toasts** say small
 things under the bar, and any script can raise one
 (`qs ipc call -- toast show game "Game Mode On"`). **Sounds**: eight
 notification sounds and the system's own, synthesised for Vero, each with a
@@ -565,7 +572,9 @@ makes workspaces of your own.
 
 </details>
 
-## Theming
+---
+
+## 🎨 Theming
 
 <details>
 <summary><b>One palette from your wallpaper, everywhere</b></summary>
@@ -601,7 +610,9 @@ python3 ~/.config/vero/add-theme.py <repo-url|file|folder> [--list] [--variant <
 
 </details>
 
-## Keybinds
+---
+
+## ⚡ Keybinds
 
 <details>
 <summary><b>The binds Vero ships</b> &nbsp;(<code>SUPER</code> + <code>/</code> shows them all, and Settings → Keybinds changes any of them)</summary>
@@ -647,7 +658,9 @@ Keep the `--`: a call that takes an argument fails without it
 
 </details>
 
-## IPC reference
+---
+
+## 🔌 IPC reference
 
 <details>
 <summary><b>Every surface is scriptable:</b> <code>qs ipc call -- &lt;target&gt; &lt;function&gt; [arg]</code></summary>
@@ -695,7 +708,9 @@ Lumen and Lens run as their own processes with launchers of their own:
 
 </details>
 
-## Requirements
+---
+
+## 📦 Requirements
 
 <details>
 <summary><b>What the installer pulls in</b></summary>
@@ -757,7 +772,9 @@ can be changed in Settings → General.
 
 </details>
 
-## Troubleshooting
+---
+
+## 🔧 Troubleshooting
 
 <details>
 <summary><b>Nothing appears when I run <code>qs</code></b></summary>
@@ -844,9 +861,9 @@ scale, and size the shell with *Interface size* in Settings → General instead.
 
 </details>
 
+---
 
-
-## The mark
+## 💠 The mark
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/logo-mark-light.svg">
@@ -857,7 +874,9 @@ The Vero mark is a V with a bevel on the right arm. The bare mark is cyan (`#00F
 
 <br clear="left">
 
-## License
+---
+
+## 📄 License
 
 MIT, see [LICENSE](LICENSE). Third-party notices are in [NOTICE.md](NOTICE.md).
 Google Sans Flex and the Poster clock's figures are
@@ -865,3 +884,10 @@ under the Open Font License (`assets/fonts`). Built on
 [Quickshell](https://quickshell.org), with colours by
 [matugen](https://github.com/InioX/matugen), following
 [Material 3 Expressive](https://m3.material.io).
+
+---
+
+<div align="center">
+  <sub>One palette from your wallpaper, from the bar to the login screen.</sub><br/>
+  <b>Maintained by Saransh Singh</b>
+</div>
